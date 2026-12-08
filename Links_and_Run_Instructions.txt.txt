@@ -1,0 +1,21 @@
+Name: Darshan M
+Project: Bike-Share Demand Planner with Explainable Forecasts
+
+GitHub Repository (Public, CI Passing):
+https://github.com/Darshan200601M/bike-share-demand-planner
+
+Release (v1.0.0 with Write-Up):
+https://github.com/Darshan200601M/bike-share-demand-planner/releases/tag/v1.0.0
+
+Demo Walkthrough Video (Google Drive, w/ Captions):
+https://drive.google.com/file/d/1ntTfHFr7HM5MFrNL_gPRBeHoSyXnnUUe/view?usp=drive_link
+
+Quickstart to Run Locally:
+1. python -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
+   (Windows: .venv\Scripts\python.exe -m pip install -r requirements.txt)
+2. .venv/bin/python -m streamlit run app.py     (precomputed results, opens immediately)
+3. .venv/bin/python run_all.py --skip-tuning    (optional rebuild; 28-day forecasting stage ~209s)
+4. .venv/bin/python -m pytest tests/ -v         (23 tests)
+
+Headline Result (Dec 4-31, 2012, 670 observed hours):
+Blend (LightGBM + Chronos-Bolt) MAE 28.95 / RMSE 48.34 vs weekly baseline MAE 62.88 / RMSE 110.18
