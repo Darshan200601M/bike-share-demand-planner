@@ -1,0 +1,22 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- C:\dev\v2\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\dev\v2
+plugins: anyio-4.16.0
+collecting ... collected 13 items
+
+tests/test_data.py::test_raw_data_schema_and_row_count PASSED            [  7%]
+tests/test_data.py::test_full_grid_continuity_and_missing_hours PASSED   [ 15%]
+tests/test_data.py::test_chronological_splits_and_weather_simulator PASSED [ 23%]
+tests/test_leakage.py::test_poison_future_bit_identical_baseline_and_lgbm[no_weather] PASSED [ 30%]
+tests/test_leakage.py::test_poison_future_bit_identical_baseline_and_lgbm[noisy_forecast] PASSED [ 38%]
+tests/test_leakage.py::test_perfect_weather_is_sensitive_to_poisoned_weather PASSED [ 46%]
+tests/test_leakage.py::test_no_lag_below_24h PASSED                      [ 53%]
+tests/test_leakage.py::test_build_feature_frame_rejects_short_lag PASSED [ 61%]
+tests/test_leakage.py::test_unobserved_lag_produces_nan_not_zero PASSED  [ 69%]
+tests/test_leakage.py::test_cv_strictly_before_test PASSED               [ 76%]
+tests/test_leakage.py::test_explanation_regex_guard_no_raw_feature_names PASSED [ 84%]
+tests/test_leakage.py::test_refit_training_data_strictly_before_refit_date PASSED [ 92%]
+tests/test_leakage.py::test_chronos_context_strictly_before_target_day PASSED [100%]
+
+============================= 13 passed in 13.22s =============================

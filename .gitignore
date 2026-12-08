@@ -1,0 +1,6 @@
+data/raw/
+data/bike.zip
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

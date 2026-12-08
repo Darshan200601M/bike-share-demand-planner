@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#EFF3F8"
+textColor = "#0F172A"
+borderColor = "#CBD5E1"
+linkColor = "#0F766E"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#0F172A"
+dataframeBorderColor = "#CBD5E1"
+baseRadius = "10px"
+buttonRadius = "10px"

@@ -1,0 +1,12 @@
+{
+  "total_runtime_sec": 610.61,
+  "tuning_runtime_sec": 98.52,
+  "atemp_r2": 0.9765,
+  "conformal_rel_pad": 0.082,
+  "cv_uncalibrated_cov_80": 0.6515,
+  "cv_calibrated_cov_80": 0.8001,
+  "blend_w_normal": 0.7,
+  "blend_w_unusual": 0.85,
+  "raw_shap_max_err_casual": 1.07e-14,
+  "raw_shap_max_err_registered": 1.78e-14
+}

@@ -1,0 +1,37 @@
+model,weather_scenario,scenario_label,day_group,n_hours,mae,rmse,coverage_80,coverage_note,runtime_sec
+SeasonalBaseline,no_weather,no_weather,All,670,62.876,110.183,,,0.82
+SeasonalBaseline,no_weather,no_weather,Normal,552,45.027,73.864,,,0.82
+SeasonalBaseline,no_weather,no_weather,Unusual,118,146.373,208.352,,,0.82
+LightGBM,no_weather,no_weather,All,670,36.864,65.35,0.7269,n=28 days (noisy),71.22
+LightGBM,no_weather,no_weather,Normal,552,36.477,63.798,0.7736,n=28 days (noisy),71.22
+LightGBM,no_weather,no_weather,Unusual,118,38.675,72.169,0.5085,n=28 days (noisy),71.22
+ChronosBolt,no_weather,no_weather,All,670,36.256,57.781,0.7955,n=28 days (noisy),1.5
+ChronosBolt,no_weather,no_weather,Normal,552,34.512,54.949,0.8188,n=28 days (noisy),1.5
+ChronosBolt,no_weather,no_weather,Unusual,118,44.413,69.51,0.6864,n=28 days (noisy),1.5
+Blend,no_weather,no_weather,All,670,34.168,60.313,0.7716,n=28 days (noisy),72.72
+Blend,no_weather,no_weather,Normal,552,33.643,58.576,0.8116,n=28 days (noisy),72.72
+Blend,no_weather,no_weather,Unusual,118,36.627,67.851,0.5847,n=28 days (noisy),72.72
+SeasonalBaseline,noisy_forecast,noisy_forecast (model selection),All,670,62.876,110.183,,,0.82
+SeasonalBaseline,noisy_forecast,noisy_forecast (model selection),Normal,408,42.35,71.64,,,0.82
+SeasonalBaseline,noisy_forecast,noisy_forecast (model selection),Unusual,262,94.84,151.835,,,0.82
+LightGBM,noisy_forecast,noisy_forecast (model selection),All,670,30.836,51.696,0.791,n=28 days (noisy),77.27
+LightGBM,noisy_forecast,noisy_forecast (model selection),Normal,408,31.128,53.403,0.826,n=28 days (noisy),77.27
+LightGBM,noisy_forecast,noisy_forecast (model selection),Unusual,262,30.382,48.918,0.7366,n=28 days (noisy),77.27
+ChronosBolt,noisy_forecast,noisy_forecast (model selection),All,670,36.256,57.781,0.7955,n=28 days (noisy),1.5
+ChronosBolt,noisy_forecast,noisy_forecast (model selection),Normal,408,30.597,47.63,0.8505,n=28 days (noisy),1.5
+ChronosBolt,noisy_forecast,noisy_forecast (model selection),Unusual,262,45.068,70.745,0.7099,n=28 days (noisy),1.5
+Blend,noisy_forecast,noisy_forecast (model selection),All,670,28.945,48.343,0.8254,n=28 days (noisy),78.77
+Blend,noisy_forecast,noisy_forecast (model selection),Normal,408,28.475,48.654,0.8676,n=28 days (noisy),78.77
+Blend,noisy_forecast,noisy_forecast (model selection),Unusual,262,29.677,47.855,0.7595,n=28 days (noisy),78.77
+SeasonalBaseline,perfect_weather,perfect_weather (not realistic),All,670,62.876,110.183,,,0.82
+SeasonalBaseline,perfect_weather,perfect_weather (not realistic),Normal,384,42.099,71.94,,,0.82
+SeasonalBaseline,perfect_weather,perfect_weather (not realistic),Unusual,286,90.773,146.602,,,0.82
+LightGBM,perfect_weather,perfect_weather (not realistic),All,670,30.461,49.909,0.8164,n=28 days (noisy),58.49
+LightGBM,perfect_weather,perfect_weather (not realistic),Normal,384,30.76,50.916,0.8438,n=28 days (noisy),58.49
+LightGBM,perfect_weather,perfect_weather (not realistic),Unusual,286,30.06,48.525,0.7797,n=28 days (noisy),58.49
+ChronosBolt,perfect_weather,perfect_weather (not realistic),All,670,36.256,57.781,0.7955,n=28 days (noisy),1.5
+ChronosBolt,perfect_weather,perfect_weather (not realistic),Normal,384,31.365,48.698,0.8438,n=28 days (noisy),1.5
+ChronosBolt,perfect_weather,perfect_weather (not realistic),Unusual,286,42.823,68.096,0.7308,n=28 days (noisy),1.5
+Blend,perfect_weather,perfect_weather (not realistic),All,670,28.548,47.005,0.8269,n=28 days (noisy),60.0
+Blend,perfect_weather,perfect_weather (not realistic),Normal,384,27.925,46.945,0.8724,n=28 days (noisy),60.0
+Blend,perfect_weather,perfect_weather (not realistic),Unusual,286,29.385,47.087,0.7657,n=28 days (noisy),60.0

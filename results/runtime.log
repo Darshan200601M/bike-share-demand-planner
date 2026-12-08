@@ -1,0 +1,22 @@
+Total end-to-end runtime: 610.61 sec (10.18 min)
+Tuning runtime (Oct-Nov CV): 98.52 sec
+atemp regression R2 (pre-test): 0.9765
+CV conformal_rel_pad: 0.082 (CV 80% cov: 0.6515 -> 0.8001)
+Uncalibrated test 80% coverage (before CV pad): {'LightGBM_no_weather': 0.6045, 'Blend_no_weather': 0.709, 'LightGBM_noisy_forecast': 0.6716, 'Blend_noisy_forecast': 0.7582, 'LightGBM_perfect_weather': 0.6851, 'Blend_perfect_weather': 0.7672}
+Missing hours: 165 (late Oct 2012 outage: 36h)
+Test observed hours: 670 / 672
+
+Test evaluation runtimes (28 days):
+           model weather_scenario  runtime_sec
+SeasonalBaseline       no_weather         0.82
+        LightGBM       no_weather        71.22
+     ChronosBolt       no_weather         1.50
+           Blend       no_weather        72.72
+SeasonalBaseline   noisy_forecast         0.82
+        LightGBM   noisy_forecast        77.27
+     ChronosBolt   noisy_forecast         1.50
+           Blend   noisy_forecast        78.77
+SeasonalBaseline  perfect_weather         0.82
+        LightGBM  perfect_weather        58.49
+     ChronosBolt  perfect_weather         1.50
+           Blend  perfect_weather        60.00

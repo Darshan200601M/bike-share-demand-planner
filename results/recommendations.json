@@ -1,0 +1,2130 @@
+[
+  {
+    "day": "2012-12-04",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5994,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 704,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 704,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,994 total rentals on 2012-12-04, with the busiest hour at 17:00 (~704 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~704 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5994 rentals (716 above typical 5278). Main drivers: temperature (884 more rentals), calendar/holiday (382 more rentals), humidity/wind (301 fewer rentals), other factors (249 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-04",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3959,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 527,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 527,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,959 total rentals on 2012-12-04, with the busiest hour at 17:00 (~527 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~527 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 3959 rentals (1409 below typical 5368). Main drivers: same-hour last week (1409 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-04",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 6057,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 725,
+    "peak_hours": [
+      "17:00",
+      "18:00",
+      "08:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 725,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 6,057 total rentals on 2012-12-04, with the busiest hour at 17:00 (~725 rentals/hr; top hours 17:00, 18:00, 08:00). Pre-position bikes before 07:00 for a safe peak capacity of ~725 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 6057 rentals (779 above typical 5278). Main drivers: temperature (884 more rentals), calendar/holiday (382 more rentals), humidity/wind (301 fewer rentals), other factors (186 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-04",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5847,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 720,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 720,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,847 total rentals on 2012-12-04, with the busiest hour at 08:00 (~720 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~720 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 5847 total rentals based on a rising 21-day demand pattern (yesterday avg 260/hr vs 21-day avg 198/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-05",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5627,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 689,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 689,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,627 total rentals on 2012-12-05, with the busiest hour at 08:00 (~689 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~689 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5627 rentals (511 above typical 5116). Main drivers: temperature (478 more rentals), calendar/holiday (345 more rentals), long-term trend (304 fewer rentals), other factors (8 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-05",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5260,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 692,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 692,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,260 total rentals on 2012-12-05, with the busiest hour at 08:00 (~692 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~692 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5260 rentals (2 below typical 5262). Main drivers: same-hour last week (2 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-05",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5353,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 670,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 670,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,353 total rentals on 2012-12-05, with the busiest hour at 08:00 (~670 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~670 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 5353 rentals (237 above typical 5116). Main drivers: temperature (478 more rentals), calendar/holiday (345 more rentals), long-term trend (304 fewer rentals), other factors (282 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-05",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 6267,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 733,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 733,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 6,267 total rentals on 2012-12-05, with the busiest hour at 08:00 (~733 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~733 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 6267 total rentals based on a rising 21-day demand pattern (yesterday avg 275/hr vs 21-day avg 203/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-06",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5178,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 632,
+    "peak_hours": [
+      "08:00",
+      "18:00",
+      "17:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 632,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,178 total rentals on 2012-12-06, with the busiest hour at 08:00 (~632 rentals/hr; top hours 08:00, 18:00, 17:00). Pre-position bikes before 07:00 for a safe peak capacity of ~632 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5178 rentals (160 below typical 5339). Main drivers: Chronos-Bolt pattern adjustment (349 more rentals), long-term trend (323 fewer rentals), recent demand (219 fewer rentals), other factors (33 more rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-06",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5323,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 679,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 679,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,323 total rentals on 2012-12-06, with the busiest hour at 08:00 (~679 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~679 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5323 rentals (46 below typical 5369). Main drivers: same-hour last week (46 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-06",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 4829,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 608,
+    "peak_hours": [
+      "08:00",
+      "18:00",
+      "17:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 608,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,829 total rentals on 2012-12-06, with the busiest hour at 08:00 (~608 rentals/hr; top hours 08:00, 18:00, 17:00). Pre-position bikes before 07:00 for a safe peak capacity of ~608 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 4829 rentals (509 below typical 5339). Main drivers: long-term trend (323 fewer rentals), recent demand (219 fewer rentals), temperature (212 fewer rentals), other factors (245 more rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-06",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5993,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 688,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 688,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,993 total rentals on 2012-12-06, with the busiest hour at 08:00 (~688 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~688 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 5993 total rentals based on a rising 21-day demand pattern (yesterday avg 239/hr vs 21-day avg 203/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-07",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5386,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 677,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 677,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,386 total rentals on 2012-12-07, with the busiest hour at 08:00 (~677 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~677 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5386 rentals (554 above typical 4832). Main drivers: calendar/holiday (478 more rentals), weather conditions (234 fewer rentals), Chronos-Bolt pattern adjustment (214 more rentals), other factors (95 more rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-07",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5668,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 729,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 729,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,668 total rentals on 2012-12-07, with the busiest hour at 08:00 (~729 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~729 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5668 rentals (354 above typical 5314). Main drivers: same-hour last week (354 more rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-07",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5171,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 722,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 722,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,171 total rentals on 2012-12-07, with the busiest hour at 08:00 (~722 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~722 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 5171 rentals (340 above typical 4832). Main drivers: calendar/holiday (478 more rentals), weather conditions (234 fewer rentals), recent demand (77 more rentals), other factors (18 more rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-07",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5886,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 590,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 590,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,886 total rentals on 2012-12-07, with the busiest hour at 17:00 (~590 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~590 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 5886 total rentals based on a rising 21-day demand pattern (yesterday avg 224/hr vs 21-day avg 203/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-08",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 4088,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 353,
+    "peak_hours": [
+      "13:00",
+      "15:00",
+      "14:00"
+    ],
+    "stage_before": "12:00",
+    "target_peak_capacity": 353,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,088 total rentals on 2012-12-08, with the busiest hour at 13:00 (~353 rentals/hr; top hours 13:00, 15:00, 14:00). Pre-position bikes before 12:00 for a safe peak capacity of ~353 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 4088 rentals (447 below typical 4535). Main drivers: recent demand (582 fewer rentals), humidity/wind (437 fewer rentals), long-term trend (243 more rentals), other factors (329 more rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-08",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5191,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 509,
+    "peak_hours": [
+      "13:00",
+      "15:00",
+      "14:00"
+    ],
+    "stage_before": "12:00",
+    "target_peak_capacity": 509,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,191 total rentals on 2012-12-08, with the busiest hour at 13:00 (~509 rentals/hr; top hours 13:00, 15:00, 14:00). Pre-position bikes before 12:00 for a safe peak capacity of ~509 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5191 rentals (292 above typical 4899). Main drivers: same-hour last week (292 more rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-08",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3970,
+    "busiest_hour": "15:00",
+    "busiest_hour_rentals": 336,
+    "peak_hours": [
+      "15:00",
+      "13:00",
+      "11:00"
+    ],
+    "stage_before": "10:00",
+    "target_peak_capacity": 336,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,970 total rentals on 2012-12-08, with the busiest hour at 15:00 (~336 rentals/hr; top hours 15:00, 13:00, 11:00). Pre-position bikes before 10:00 for a safe peak capacity of ~336 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 3970 rentals (565 below typical 4535). Main drivers: recent demand (582 fewer rentals), humidity/wind (437 fewer rentals), long-term trend (243 more rentals), other factors (212 more rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-08",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 4362,
+    "busiest_hour": "14:00",
+    "busiest_hour_rentals": 396,
+    "peak_hours": [
+      "14:00",
+      "13:00",
+      "12:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 396,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,362 total rentals on 2012-12-08, with the busiest hour at 14:00 (~396 rentals/hr; top hours 14:00, 13:00, 12:00). Pre-position bikes before 11:00 for a safe peak capacity of ~396 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 4362 total rentals based on a rising 21-day demand pattern (yesterday avg 209/hr vs 21-day avg 202/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-09",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 3827,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 477,
+    "peak_hours": [
+      "12:00",
+      "13:00",
+      "11:00"
+    ],
+    "stage_before": "10:00",
+    "target_peak_capacity": 526,
+    "buffer_bikes": 49,
+    "recommendation": "Plan for 3,827 total rentals on 2012-12-09, with the busiest hour at 12:00 (~477 rentals/hr; top hours 12:00, 13:00, 11:00). Pre-position bikes before 10:00 for a safe peak capacity of ~526 bikes/hr (includes a +49 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 3827 rentals (514 below typical 4341). Main drivers: humidity/wind (765 fewer rentals), weather conditions (620 fewer rentals), long-term trend (300 more rentals), other factors (571 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-09",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4649,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 520,
+    "peak_hours": [
+      "12:00",
+      "14:00",
+      "16:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 520,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,649 total rentals on 2012-12-09, with the busiest hour at 12:00 (~520 rentals/hr; top hours 12:00, 14:00, 16:00). Pre-position bikes before 11:00 for a safe peak capacity of ~520 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 4649 rentals (4 above typical 4645). Main drivers: same-hour last week (4 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-09",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 3686,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 482,
+    "peak_hours": [
+      "12:00",
+      "13:00",
+      "11:00"
+    ],
+    "stage_before": "10:00",
+    "target_peak_capacity": 528,
+    "buffer_bikes": 46,
+    "recommendation": "Plan for 3,686 total rentals on 2012-12-09, with the busiest hour at 12:00 (~482 rentals/hr; top hours 12:00, 13:00, 11:00). Pre-position bikes before 10:00 for a safe peak capacity of ~528 bikes/hr (includes a +46 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 3686 rentals (655 below typical 4341). Main drivers: humidity/wind (765 fewer rentals), weather conditions (620 fewer rentals), long-term trend (300 more rentals), other factors (430 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-09",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4627,
+    "busiest_hour": "14:00",
+    "busiest_hour_rentals": 469,
+    "peak_hours": [
+      "14:00",
+      "12:00",
+      "13:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 535,
+    "buffer_bikes": 66,
+    "recommendation": "Plan for 4,627 total rentals on 2012-12-09, with the busiest hour at 14:00 (~469 rentals/hr; top hours 14:00, 12:00, 13:00). Pre-position bikes before 11:00 for a safe peak capacity of ~535 bikes/hr (includes a +66 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 4627 total rentals based on a rising 21-day demand pattern (yesterday avg 233/hr vs 21-day avg 202/hr). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-10",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4872,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 616,
+    "peak_hours": [
+      "17:00",
+      "18:00",
+      "08:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 674,
+    "buffer_bikes": 58,
+    "recommendation": "Plan for 4,872 total rentals on 2012-12-10, with the busiest hour at 17:00 (~616 rentals/hr; top hours 17:00, 18:00, 08:00). Pre-position bikes before 07:00 for a safe peak capacity of ~674 bikes/hr (includes a +58 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 4872 rentals (636 below typical 5507). Main drivers: humidity/wind (671 fewer rentals), weather conditions (267 fewer rentals), temperature (203 more rentals), other factors (99 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-10",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 6234,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 731,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 731,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 6,234 total rentals on 2012-12-10, with the busiest hour at 08:00 (~731 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~731 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 6234 rentals (627 above typical 5607). Main drivers: same-hour last week (627 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-10",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4822,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 617,
+    "peak_hours": [
+      "17:00",
+      "18:00",
+      "08:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 676,
+    "buffer_bikes": 59,
+    "recommendation": "Plan for 4,822 total rentals on 2012-12-10, with the busiest hour at 17:00 (~617 rentals/hr; top hours 17:00, 18:00, 08:00). Pre-position bikes before 07:00 for a safe peak capacity of ~676 bikes/hr (includes a +59 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 4822 rentals (685 below typical 5507). Main drivers: humidity/wind (671 fewer rentals), weather conditions (267 fewer rentals), temperature (203 more rentals), other factors (49 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-10",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 5153,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 642,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 699,
+    "buffer_bikes": 57,
+    "recommendation": "Plan for 5,153 total rentals on 2012-12-10, with the busiest hour at 08:00 (~642 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~699 bikes/hr (includes a +57 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 5153 total rentals based on a softening 21-day demand pattern (yesterday avg 134/hr vs 21-day avg 199/hr). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-11",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5662,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 687,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 687,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,662 total rentals on 2012-12-11, with the busiest hour at 08:00 (~687 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~687 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5662 rentals (61 above typical 5601). Main drivers: temperature (213 fewer rentals), calendar/holiday (186 more rentals), humidity/wind (150 more rentals), other factors (62 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-11",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 6606,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 743,
+    "peak_hours": [
+      "17:00",
+      "18:00",
+      "08:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 743,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 6,606 total rentals on 2012-12-11, with the busiest hour at 17:00 (~743 rentals/hr; top hours 17:00, 18:00, 08:00). Pre-position bikes before 07:00 for a safe peak capacity of ~743 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 6606 rentals (839 above typical 5767). Main drivers: same-hour last week (839 more rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-11",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5662,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 694,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 694,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,662 total rentals on 2012-12-11, with the busiest hour at 08:00 (~694 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~694 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 5662 rentals (61 above typical 5601). Main drivers: temperature (213 fewer rentals), calendar/holiday (186 more rentals), humidity/wind (150 more rentals), other factors (62 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-11",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5661,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 671,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 671,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,661 total rentals on 2012-12-11, with the busiest hour at 08:00 (~671 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~671 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 5661 total rentals based on a rising 21-day demand pattern (yesterday avg 215/hr vs 21-day avg 198/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-12",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5468,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 642,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 642,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,468 total rentals on 2012-12-12, with the busiest hour at 17:00 (~642 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~642 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5468 rentals (191 above typical 5277). Main drivers: calendar/holiday (254 more rentals), long-term trend (166 more rentals), recent demand (134 fewer rentals), other factors (95 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-12",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5729,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 759,
+    "peak_hours": [
+      "08:00",
+      "18:00",
+      "17:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 759,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,729 total rentals on 2012-12-12, with the busiest hour at 08:00 (~759 rentals/hr; top hours 08:00, 18:00, 17:00). Pre-position bikes before 07:00 for a safe peak capacity of ~759 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5729 rentals (314 above typical 5415). Main drivers: same-hour last week (314 more rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-12",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5414,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 643,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 643,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,414 total rentals on 2012-12-12, with the busiest hour at 17:00 (~643 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~643 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 5414 rentals (136 above typical 5277). Main drivers: calendar/holiday (254 more rentals), long-term trend (166 more rentals), recent demand (134 fewer rentals), other factors (149 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-12",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5595,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 678,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 678,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,595 total rentals on 2012-12-12, with the busiest hour at 08:00 (~678 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~678 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 5595 total rentals based on a rising 21-day demand pattern (yesterday avg 229/hr vs 21-day avg 198/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-13",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5469,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 647,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 647,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,469 total rentals on 2012-12-13, with the busiest hour at 08:00 (~647 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~647 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5469 rentals (174 above typical 5295). Main drivers: recent demand (280 fewer rentals), temperature (264 more rentals), long-term trend (158 more rentals), other factors (33 more rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-13",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5375,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 659,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 659,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,375 total rentals on 2012-12-13, with the busiest hour at 08:00 (~659 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~659 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5375 rentals (2 below typical 5377). Main drivers: same-hour last week (2 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-13",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5430,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 654,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 654,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,430 total rentals on 2012-12-13, with the busiest hour at 08:00 (~654 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~654 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 5430 rentals (135 above typical 5295). Main drivers: recent demand (280 fewer rentals), temperature (264 more rentals), long-term trend (158 more rentals), other factors (6 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-13",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5561,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 629,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 629,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,561 total rentals on 2012-12-13, with the busiest hour at 08:00 (~629 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~629 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 5561 total rentals based on a rising 21-day demand pattern (yesterday avg 222/hr vs 21-day avg 198/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-14",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5335,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 560,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 560,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,335 total rentals on 2012-12-14, with the busiest hour at 08:00 (~560 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~560 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5335 rentals (826 above typical 4509). Main drivers: calendar/holiday (436 more rentals), long-term trend (254 more rentals), temperature (239 fewer rentals), other factors (375 more rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-14",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5008,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 568,
+    "peak_hours": [
+      "17:00",
+      "18:00",
+      "08:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 568,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,008 total rentals on 2012-12-14, with the busiest hour at 17:00 (~568 rentals/hr; top hours 17:00, 18:00, 08:00). Pre-position bikes before 07:00 for a safe peak capacity of ~568 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5008 rentals (91 above typical 4917). Main drivers: same-hour last week (91 more rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-14",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5228,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 578,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 578,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,228 total rentals on 2012-12-14, with the busiest hour at 08:00 (~578 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~578 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 5228 rentals (719 above typical 4509). Main drivers: calendar/holiday (436 more rentals), long-term trend (254 more rentals), temperature (239 fewer rentals), other factors (268 more rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-14",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5585,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 557,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 557,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,585 total rentals on 2012-12-14, with the busiest hour at 17:00 (~557 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~557 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 5585 total rentals based on a rising 21-day demand pattern (yesterday avg 230/hr vs 21-day avg 204/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-15",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 4716,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 439,
+    "peak_hours": [
+      "13:00",
+      "12:00",
+      "14:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 439,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,716 total rentals on 2012-12-15, with the busiest hour at 13:00 (~439 rentals/hr; top hours 13:00, 12:00, 14:00). Pre-position bikes before 11:00 for a safe peak capacity of ~439 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 4716 rentals (542 above typical 4174). Main drivers: temperature (311 more rentals), humidity/wind (252 more rentals), long-term trend (215 more rentals), other factors (235 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-15",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5582,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 547,
+    "peak_hours": [
+      "13:00",
+      "14:00",
+      "15:00"
+    ],
+    "stage_before": "12:00",
+    "target_peak_capacity": 547,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,582 total rentals on 2012-12-15, with the busiest hour at 13:00 (~547 rentals/hr; top hours 13:00, 14:00, 15:00). Pre-position bikes before 12:00 for a safe peak capacity of ~547 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5582 rentals (1104 above typical 4478). Main drivers: same-hour last week (1104 more rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-15",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 4913,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 464,
+    "peak_hours": [
+      "13:00",
+      "12:00",
+      "15:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 464,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,913 total rentals on 2012-12-15, with the busiest hour at 13:00 (~464 rentals/hr; top hours 13:00, 12:00, 15:00). Pre-position bikes before 11:00 for a safe peak capacity of ~464 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 4913 rentals (739 above typical 4174). Main drivers: temperature (311 more rentals), humidity/wind (252 more rentals), long-term trend (215 more rentals), other factors (38 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-15",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 4255,
+    "busiest_hour": "14:00",
+    "busiest_hour_rentals": 386,
+    "peak_hours": [
+      "14:00",
+      "13:00",
+      "15:00"
+    ],
+    "stage_before": "12:00",
+    "target_peak_capacity": 386,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,255 total rentals on 2012-12-15, with the busiest hour at 14:00 (~386 rentals/hr; top hours 14:00, 13:00, 15:00). Pre-position bikes before 12:00 for a safe peak capacity of ~386 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 4255 total rentals based on a rising 21-day demand pattern (yesterday avg 234/hr vs 21-day avg 208/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-16",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3789,
+    "busiest_hour": "14:00",
+    "busiest_hour_rentals": 390,
+    "peak_hours": [
+      "14:00",
+      "13:00",
+      "12:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 390,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,789 total rentals on 2012-12-16, with the busiest hour at 14:00 (~390 rentals/hr; top hours 14:00, 13:00, 12:00). Pre-position bikes before 11:00 for a safe peak capacity of ~390 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 3789 rentals (175 above typical 3614). Main drivers: long-term trend (277 more rentals), humidity/wind (192 fewer rentals), calendar/holiday (177 more rentals), other factors (86 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-16",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3228,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 315,
+    "peak_hours": [
+      "12:00",
+      "13:00",
+      "16:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 315,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,228 total rentals on 2012-12-16, with the busiest hour at 12:00 (~315 rentals/hr; top hours 12:00, 13:00, 16:00). Pre-position bikes before 11:00 for a safe peak capacity of ~315 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 3228 rentals (370 below typical 3598). Main drivers: same-hour last week (370 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-16",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3798,
+    "busiest_hour": "14:00",
+    "busiest_hour_rentals": 399,
+    "peak_hours": [
+      "14:00",
+      "13:00",
+      "12:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 399,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,798 total rentals on 2012-12-16, with the busiest hour at 14:00 (~399 rentals/hr; top hours 14:00, 13:00, 12:00). Pre-position bikes before 11:00 for a safe peak capacity of ~399 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 3798 rentals (184 above typical 3614). Main drivers: long-term trend (277 more rentals), humidity/wind (192 fewer rentals), calendar/holiday (177 more rentals), other factors (77 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-16",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3768,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 384,
+    "peak_hours": [
+      "12:00",
+      "13:00",
+      "14:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 384,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,768 total rentals on 2012-12-16, with the busiest hour at 12:00 (~384 rentals/hr; top hours 12:00, 13:00, 14:00). Pre-position bikes before 11:00 for a safe peak capacity of ~384 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 3768 total rentals based on a softening 21-day demand pattern (yesterday avg 210/hr vs 21-day avg 213/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-17",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4634,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 583,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 659,
+    "buffer_bikes": 76,
+    "recommendation": "Plan for 4,634 total rentals on 2012-12-17, with the busiest hour at 08:00 (~583 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~659 bikes/hr (includes a +76 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 4634 rentals (783 below typical 5417). Main drivers: humidity/wind (544 fewer rentals), weather conditions (307 fewer rentals), recent demand (169 fewer rentals), other factors (237 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-17",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 5170,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 616,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 616,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,170 total rentals on 2012-12-17, with the busiest hour at 17:00 (~616 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~616 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5170 rentals (350 below typical 5520). Main drivers: same-hour last week (350 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-17",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4590,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 575,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 655,
+    "buffer_bikes": 80,
+    "recommendation": "Plan for 4,590 total rentals on 2012-12-17, with the busiest hour at 08:00 (~575 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~655 bikes/hr (includes a +80 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 4590 rentals (827 below typical 5417). Main drivers: humidity/wind (544 fewer rentals), weather conditions (307 fewer rentals), recent demand (169 fewer rentals), other factors (193 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-17",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4885,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 630,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 684,
+    "buffer_bikes": 54,
+    "recommendation": "Plan for 4,885 total rentals on 2012-12-17, with the busiest hour at 08:00 (~630 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~684 bikes/hr (includes a +54 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 4885 total rentals based on a softening 21-day demand pattern (yesterday avg 158/hr vs 21-day avg 216/hr). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-18",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5251,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 653,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 653,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,251 total rentals on 2012-12-18, with the busiest hour at 08:00 (~653 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~653 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5251 rentals (337 below typical 5588). Main drivers: humidity/wind (147 fewer rentals), Chronos-Bolt pattern adjustment (121 fewer rentals), recent demand (113 fewer rentals), other factors (44 more rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-18",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5501,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 724,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 724,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,501 total rentals on 2012-12-18, with the busiest hour at 08:00 (~724 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~724 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5501 rentals (227 below typical 5728). Main drivers: same-hour last week (227 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-18",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5372,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 659,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 659,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,372 total rentals on 2012-12-18, with the busiest hour at 08:00 (~659 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~659 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 5372 rentals (216 below typical 5588). Main drivers: humidity/wind (147 fewer rentals), recent demand (113 fewer rentals), temperature (79 more rentals), other factors (34 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-18",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 4968,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 639,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 639,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,968 total rentals on 2012-12-18, with the busiest hour at 08:00 (~639 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~639 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 4968 total rentals based on a softening 21-day demand pattern (yesterday avg 191/hr vs 21-day avg 215/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-19",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5310,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 598,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 598,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,310 total rentals on 2012-12-19, with the busiest hour at 08:00 (~598 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~598 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 5310 rentals (0 above typical 5309). Main drivers: humidity/wind (162 fewer rentals), calendar/holiday (112 more rentals), long-term trend (86 more rentals), other factors (35 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-19",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5319,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 688,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 688,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,319 total rentals on 2012-12-19, with the busiest hour at 08:00 (~688 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~688 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5319 rentals (126 below typical 5445). Main drivers: same-hour last week (126 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-19",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5292,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 573,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 573,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,292 total rentals on 2012-12-19, with the busiest hour at 08:00 (~573 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~573 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 5292 rentals (17 below typical 5309). Main drivers: humidity/wind (162 fewer rentals), calendar/holiday (112 more rentals), long-term trend (86 more rentals), other factors (53 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-19",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5351,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 655,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 655,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,351 total rentals on 2012-12-19, with the busiest hour at 08:00 (~655 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~655 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 5351 total rentals based on a rising 21-day demand pattern (yesterday avg 232/hr vs 21-day avg 218/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-20",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4961,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 686,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 729,
+    "buffer_bikes": 43,
+    "recommendation": "Plan for 4,961 total rentals on 2012-12-20, with the busiest hour at 08:00 (~686 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~729 bikes/hr (includes a +43 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 4961 rentals (388 below typical 5350). Main drivers: weather conditions (481 fewer rentals), temperature (216 more rentals), recent demand (194 fewer rentals), other factors (71 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-20",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 5532,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 679,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 679,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,532 total rentals on 2012-12-20, with the busiest hour at 08:00 (~679 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~679 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5532 rentals (121 above typical 5411). Main drivers: same-hour last week (121 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-20",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4885,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 698,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 738,
+    "buffer_bikes": 40,
+    "recommendation": "Plan for 4,885 total rentals on 2012-12-20, with the busiest hour at 08:00 (~698 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~738 bikes/hr (includes a +40 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 4885 rentals (465 below typical 5350). Main drivers: weather conditions (481 fewer rentals), temperature (216 more rentals), recent demand (194 fewer rentals), other factors (5 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-20",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 5394,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 615,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 671,
+    "buffer_bikes": 56,
+    "recommendation": "Plan for 5,394 total rentals on 2012-12-20, with the busiest hour at 08:00 (~615 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~671 bikes/hr (includes a +56 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 5394 total rentals based on a rising 21-day demand pattern (yesterday avg 219/hr vs 21-day avg 218/hr). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-21",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4448,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 567,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 633,
+    "buffer_bikes": 66,
+    "recommendation": "Plan for 4,448 total rentals on 2012-12-21, with the busiest hour at 08:00 (~567 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~633 bikes/hr (includes a +66 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 4448 rentals (926 below typical 5374). Main drivers: calendar/holiday (386 fewer rentals), recent demand (265 fewer rentals), weather conditions (127 fewer rentals), other factors (148 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-21",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 5611,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 636,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 636,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,611 total rentals on 2012-12-21, with the busiest hour at 08:00 (~636 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~636 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5611 rentals (146 above typical 5465). Main drivers: same-hour last week (146 more rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-21",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4415,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 583,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 647,
+    "buffer_bikes": 64,
+    "recommendation": "Plan for 4,415 total rentals on 2012-12-21, with the busiest hour at 08:00 (~583 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~647 bikes/hr (includes a +64 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 4415 rentals (959 below typical 5374). Main drivers: calendar/holiday (386 fewer rentals), recent demand (265 fewer rentals), weather conditions (127 fewer rentals), other factors (181 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-21",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 4636,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 496,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 578,
+    "buffer_bikes": 82,
+    "recommendation": "Plan for 4,636 total rentals on 2012-12-21, with the busiest hour at 17:00 (~496 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~578 bikes/hr (includes a +82 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 4636 total rentals based on a softening 21-day demand pattern (yesterday avg 172/hr vs 21-day avg 216/hr). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-22",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3185,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 337,
+    "peak_hours": [
+      "13:00",
+      "14:00",
+      "12:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 337,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,185 total rentals on 2012-12-22, with the busiest hour at 13:00 (~337 rentals/hr; top hours 13:00, 14:00, 12:00). Pre-position bikes before 11:00 for a safe peak capacity of ~337 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 3185 rentals (1992 below typical 5176). Main drivers: recent demand (646 fewer rentals), temperature (566 fewer rentals), calendar/holiday (526 fewer rentals), other factors (254 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-22",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 5047,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 456,
+    "peak_hours": [
+      "13:00",
+      "12:00",
+      "15:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 456,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,047 total rentals on 2012-12-22, with the busiest hour at 13:00 (~456 rentals/hr; top hours 13:00, 12:00, 15:00). Pre-position bikes before 11:00 for a safe peak capacity of ~456 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5047 rentals (226 below typical 5273). Main drivers: same-hour last week (226 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-22",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3179,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 351,
+    "peak_hours": [
+      "13:00",
+      "14:00",
+      "12:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 351,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,179 total rentals on 2012-12-22, with the busiest hour at 13:00 (~351 rentals/hr; top hours 13:00, 14:00, 12:00). Pre-position bikes before 11:00 for a safe peak capacity of ~351 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 3179 rentals (1997 below typical 5176). Main drivers: recent demand (646 fewer rentals), temperature (566 fewer rentals), calendar/holiday (526 fewer rentals), other factors (259 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-22",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3197,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 305,
+    "peak_hours": [
+      "13:00",
+      "14:00",
+      "12:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 305,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,197 total rentals on 2012-12-22, with the busiest hour at 13:00 (~305 rentals/hr; top hours 13:00, 14:00, 12:00). Pre-position bikes before 11:00 for a safe peak capacity of ~305 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 3197 total rentals based on a softening 21-day demand pattern (yesterday avg 151/hr vs 21-day avg 212/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-23",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: recent demand unusually below 4-week norm",
+    "expected_total_rentals": 1891,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 227,
+    "peak_hours": [
+      "12:00",
+      "14:00",
+      "15:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 309,
+    "buffer_bikes": 82,
+    "recommendation": "Plan for 1,891 total rentals on 2012-12-23, with the busiest hour at 12:00 (~227 rentals/hr; top hours 12:00, 14:00, 15:00). Pre-position bikes before 11:00 for a safe peak capacity of ~309 bikes/hr (includes a +82 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 1891 rentals (2254 below typical 4145). Main drivers: recent demand (821 fewer rentals), temperature (731 fewer rentals), calendar/holiday (468 fewer rentals), other factors (233 fewer rentals). Caution: forecast is less reliable (Unusual day: recent demand unusually below 4-week norm).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-23",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: recent demand unusually below 4-week norm",
+    "expected_total_rentals": 3786,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 417,
+    "peak_hours": [
+      "12:00",
+      "16:00",
+      "13:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 417,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,786 total rentals on 2012-12-23, with the busiest hour at 12:00 (~417 rentals/hr; top hours 12:00, 16:00, 13:00). Pre-position bikes before 11:00 for a safe peak capacity of ~417 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 3786 rentals (257 below typical 4043). Main drivers: same-hour last week (257 fewer rentals). Caution: forecast is less reliable (Unusual day: recent demand unusually below 4-week norm).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-23",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: recent demand unusually below 4-week norm",
+    "expected_total_rentals": 1911,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 233,
+    "peak_hours": [
+      "12:00",
+      "14:00",
+      "15:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 321,
+    "buffer_bikes": 88,
+    "recommendation": "Plan for 1,911 total rentals on 2012-12-23, with the busiest hour at 12:00 (~233 rentals/hr; top hours 12:00, 14:00, 15:00). Pre-position bikes before 11:00 for a safe peak capacity of ~321 bikes/hr (includes a +88 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 1911 rentals (2234 below typical 4145). Main drivers: recent demand (821 fewer rentals), temperature (731 fewer rentals), calendar/holiday (468 fewer rentals), other factors (213 fewer rentals). Caution: forecast is less reliable (Unusual day: recent demand unusually below 4-week norm).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-23",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: recent demand unusually below 4-week norm",
+    "expected_total_rentals": 1779,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 194,
+    "peak_hours": [
+      "12:00",
+      "13:00",
+      "11:00"
+    ],
+    "stage_before": "10:00",
+    "target_peak_capacity": 240,
+    "buffer_bikes": 46,
+    "recommendation": "Plan for 1,779 total rentals on 2012-12-23, with the busiest hour at 12:00 (~194 rentals/hr; top hours 12:00, 13:00, 11:00). Pre-position bikes before 10:00 for a safe peak capacity of ~240 bikes/hr (includes a +46 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 1779 total rentals based on a softening 21-day demand pattern (yesterday avg 73/hr vs 21-day avg 205/hr). Caution: forecast is less reliable (Unusual day: recent demand unusually below 4-week norm).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-24",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 2137,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 338,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 477,
+    "buffer_bikes": 139,
+    "recommendation": "Plan for 2,137 total rentals on 2012-12-24, with the busiest hour at 08:00 (~338 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~477 bikes/hr (includes a +139 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 2137 rentals (3197 below typical 5335). Main drivers: calendar/holiday (1611 fewer rentals), weather conditions (660 fewer rentals), temperature (572 fewer rentals), other factors (355 fewer rentals). Caution: forecast is less reliable (Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-24",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 4585,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 592,
+    "peak_hours": [
+      "08:00",
+      "18:00",
+      "17:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 592,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,585 total rentals on 2012-12-24, with the busiest hour at 08:00 (~592 rentals/hr; top hours 08:00, 18:00, 17:00). Pre-position bikes before 07:00 for a safe peak capacity of ~592 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 4585 rentals (857 below typical 5442). Main drivers: same-hour last week (857 fewer rentals). Caution: forecast is less reliable (Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-24",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 2102,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 357,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 508,
+    "buffer_bikes": 151,
+    "recommendation": "Plan for 2,102 total rentals on 2012-12-24, with the busiest hour at 08:00 (~357 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~508 bikes/hr (includes a +151 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 2102 rentals (3232 below typical 5335). Main drivers: calendar/holiday (1611 fewer rentals), weather conditions (660 fewer rentals), temperature (572 fewer rentals), other factors (390 fewer rentals). Caution: forecast is less reliable (Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-24",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 2335,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 249,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 320,
+    "buffer_bikes": 71,
+    "recommendation": "Plan for 2,335 total rentals on 2012-12-24, with the busiest hour at 17:00 (~249 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~320 bikes/hr (includes a +71 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 2335 total rentals based on a softening 21-day demand pattern (yesterday avg 74/hr vs 21-day avg 199/hr). Caution: forecast is less reliable (Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-25",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: public holiday; Dec 24-26 holiday closure window; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 1567,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 180,
+    "peak_hours": [
+      "13:00",
+      "14:00",
+      "17:00"
+    ],
+    "stage_before": "12:00",
+    "target_peak_capacity": 270,
+    "buffer_bikes": 90,
+    "recommendation": "Plan for 1,567 total rentals on 2012-12-25, with the busiest hour at 13:00 (~180 rentals/hr; top hours 13:00, 14:00, 17:00). Pre-position bikes before 12:00 for a safe peak capacity of ~270 bikes/hr (includes a +90 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 1567 rentals (3991 below typical 5558). Main drivers: calendar/holiday (2017 fewer rentals), recent demand (1056 fewer rentals), temperature (391 fewer rentals), other factors (527 fewer rentals). Caution: forecast is less reliable (Unusual day: public holiday; Dec 24-26 holiday closure window; recent demand unusually below 4-week norm).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-25",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: public holiday; Dec 24-26 holiday closure window; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 5557,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 662,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 662,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,557 total rentals on 2012-12-25, with the busiest hour at 08:00 (~662 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~662 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5557 rentals (117 below typical 5674). Main drivers: same-hour last week (117 fewer rentals). Caution: forecast is less reliable (Unusual day: public holiday; Dec 24-26 holiday closure window; recent demand unusually below 4-week norm).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-25",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: public holiday; Dec 24-26 holiday closure window; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 1513,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 187,
+    "peak_hours": [
+      "13:00",
+      "14:00",
+      "12:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 282,
+    "buffer_bikes": 95,
+    "recommendation": "Plan for 1,513 total rentals on 2012-12-25, with the busiest hour at 13:00 (~187 rentals/hr; top hours 13:00, 14:00, 12:00). Pre-position bikes before 11:00 for a safe peak capacity of ~282 bikes/hr (includes a +95 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 1513 rentals (4045 below typical 5558). Main drivers: calendar/holiday (2017 fewer rentals), recent demand (1056 fewer rentals), temperature (391 fewer rentals), other factors (581 fewer rentals). Caution: forecast is less reliable (Unusual day: public holiday; Dec 24-26 holiday closure window; recent demand unusually below 4-week norm).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-25",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: public holiday; Dec 24-26 holiday closure window; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 1875,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 213,
+    "peak_hours": [
+      "17:00",
+      "18:00",
+      "08:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 310,
+    "buffer_bikes": 97,
+    "recommendation": "Plan for 1,875 total rentals on 2012-12-25, with the busiest hour at 17:00 (~213 rentals/hr; top hours 17:00, 18:00, 08:00). Pre-position bikes before 07:00 for a safe peak capacity of ~310 bikes/hr (includes a +97 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 1875 total rentals based on a softening 21-day demand pattern (yesterday avg 38/hr vs 21-day avg 189/hr). Caution: forecast is less reliable (Unusual day: public holiday; Dec 24-26 holiday closure window; recent demand unusually below 4-week norm).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-26",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 828,
+    "busiest_hour": "18:00",
+    "busiest_hour_rentals": 76,
+    "peak_hours": [
+      "18:00",
+      "16:00",
+      "08:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 222,
+    "buffer_bikes": 146,
+    "recommendation": "Plan for 828 total rentals on 2012-12-26, with the busiest hour at 18:00 (~76 rentals/hr; top hours 18:00, 16:00, 08:00). Pre-position bikes before 07:00 for a safe peak capacity of ~222 bikes/hr (includes a +146 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 828 rentals (4539 below typical 5367). Main drivers: calendar/holiday (1867 fewer rentals), weather conditions (783 fewer rentals), recent demand (766 fewer rentals), other factors (1123 fewer rentals). Caution: forecast is less reliable (Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-26",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 5267,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 678,
+    "peak_hours": [
+      "08:00",
+      "18:00",
+      "17:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 678,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 5,267 total rentals on 2012-12-26, with the busiest hour at 08:00 (~678 rentals/hr; top hours 08:00, 18:00, 17:00). Pre-position bikes before 07:00 for a safe peak capacity of ~678 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 5267 rentals (123 below typical 5390). Main drivers: same-hour last week (123 fewer rentals). Caution: forecast is less reliable (Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-26",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 727,
+    "busiest_hour": "18:00",
+    "busiest_hour_rentals": 74,
+    "peak_hours": [
+      "18:00",
+      "16:00",
+      "08:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 235,
+    "buffer_bikes": 161,
+    "recommendation": "Plan for 727 total rentals on 2012-12-26, with the busiest hour at 18:00 (~74 rentals/hr; top hours 18:00, 16:00, 08:00). Pre-position bikes before 07:00 for a safe peak capacity of ~235 bikes/hr (includes a +161 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 727 rentals (4640 below typical 5367). Main drivers: calendar/holiday (1867 fewer rentals), weather conditions (783 fewer rentals), recent demand (766 fewer rentals), other factors (1223 fewer rentals). Caution: forecast is less reliable (Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-26",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 1399,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 133,
+    "peak_hours": [
+      "13:00",
+      "12:00",
+      "14:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 205,
+    "buffer_bikes": 72,
+    "recommendation": "Plan for 1,399 total rentals on 2012-12-26, with the busiest hour at 13:00 (~133 rentals/hr; top hours 13:00, 12:00, 14:00). Pre-position bikes before 11:00 for a safe peak capacity of ~205 bikes/hr (includes a +72 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 1399 total rentals based on a softening 21-day demand pattern (yesterday avg 42/hr vs 21-day avg 178/hr). Caution: forecast is less reliable (Unusual day: Dec 24-26 holiday closure window; rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-27",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 2599,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 300,
+    "peak_hours": [
+      "08:00",
+      "18:00",
+      "17:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 416,
+    "buffer_bikes": 116,
+    "recommendation": "Plan for 2,599 total rentals on 2012-12-27, with the busiest hour at 08:00 (~300 rentals/hr; top hours 08:00, 18:00, 17:00). Pre-position bikes before 07:00 for a safe peak capacity of ~416 bikes/hr (includes a +116 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 2599 rentals (2656 below typical 5255). Main drivers: recent demand (1019 fewer rentals), calendar/holiday (607 fewer rentals), long-term trend (398 fewer rentals), other factors (631 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-27",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 4128,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 599,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 599,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 4,128 total rentals on 2012-12-27, with the busiest hour at 08:00 (~599 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~599 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 4128 rentals (1170 below typical 5298). Main drivers: same-hour last week (1170 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-27",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 2959,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 350,
+    "peak_hours": [
+      "08:00",
+      "18:00",
+      "17:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 483,
+    "buffer_bikes": 133,
+    "recommendation": "Plan for 2,959 total rentals on 2012-12-27, with the busiest hour at 08:00 (~350 rentals/hr; top hours 08:00, 18:00, 17:00). Pre-position bikes before 07:00 for a safe peak capacity of ~483 bikes/hr (includes a +133 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 2959 rentals (2296 below typical 5255). Main drivers: recent demand (1019 fewer rentals), calendar/holiday (607 fewer rentals), long-term trend (398 fewer rentals), other factors (272 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-27",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast; recent demand unusually below 4-week norm",
+    "expected_total_rentals": 559,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 51,
+    "peak_hours": [
+      "13:00",
+      "12:00",
+      "14:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 88,
+    "buffer_bikes": 37,
+    "recommendation": "Plan for 559 total rentals on 2012-12-27, with the busiest hour at 13:00 (~51 rentals/hr; top hours 13:00, 12:00, 14:00). Pre-position bikes before 11:00 for a safe peak capacity of ~88 bikes/hr (includes a +37 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 559 total rentals based on a softening 21-day demand pattern (yesterday avg 18/hr vs 21-day avg 167/hr). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast; recent demand unusually below 4-week norm).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-28",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 2416,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 260,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 260,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 2,416 total rentals on 2012-12-28, with the busiest hour at 08:00 (~260 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~260 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 2416 rentals (2442 below typical 4858). Main drivers: recent demand (1088 fewer rentals), long-term trend (511 fewer rentals), temperature (453 fewer rentals), other factors (391 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-28",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3623,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 472,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "16:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 472,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,623 total rentals on 2012-12-28, with the busiest hour at 08:00 (~472 rentals/hr; top hours 08:00, 17:00, 16:00). Pre-position bikes before 07:00 for a safe peak capacity of ~472 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 3623 rentals (1376 below typical 4999). Main drivers: same-hour last week (1376 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-28",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 2398,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 282,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 282,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 2,398 total rentals on 2012-12-28, with the busiest hour at 08:00 (~282 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~282 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 2398 rentals (2460 below typical 4858). Main drivers: recent demand (1088 fewer rentals), long-term trend (511 fewer rentals), temperature (453 fewer rentals), other factors (408 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-28",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 2458,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 241,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 241,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 2,458 total rentals on 2012-12-28, with the busiest hour at 17:00 (~241 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~241 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 2458 total rentals based on a softening 21-day demand pattern (yesterday avg 88/hr vs 21-day avg 161/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-29",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 2034,
+    "busiest_hour": "16:00",
+    "busiest_hour_rentals": 202,
+    "peak_hours": [
+      "16:00",
+      "15:00",
+      "14:00"
+    ],
+    "stage_before": "13:00",
+    "target_peak_capacity": 290,
+    "buffer_bikes": 88,
+    "recommendation": "Plan for 2,034 total rentals on 2012-12-29, with the busiest hour at 16:00 (~202 rentals/hr; top hours 16:00, 15:00, 14:00). Pre-position bikes before 13:00 for a safe peak capacity of ~290 bikes/hr (includes a +88 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Blend combines 85% LightGBM and 15% Chronos-Bolt: total predicted demand is 2034 rentals (1926 below typical 3960). Main drivers: recent demand (566 fewer rentals), temperature (438 fewer rentals), weather conditions (308 fewer rentals), other factors (615 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-29",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 1749,
+    "busiest_hour": "14:00",
+    "busiest_hour_rentals": 161,
+    "peak_hours": [
+      "14:00",
+      "11:00",
+      "13:00"
+    ],
+    "stage_before": "10:00",
+    "target_peak_capacity": 161,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 1,749 total rentals on 2012-12-29, with the busiest hour at 14:00 (~161 rentals/hr; top hours 14:00, 11:00, 13:00). Pre-position bikes before 10:00 for a safe peak capacity of ~161 bikes/hr (includes a +0 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 1749 rentals (2643 below typical 4392). Main drivers: same-hour last week (2643 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-29",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 1907,
+    "busiest_hour": "16:00",
+    "busiest_hour_rentals": 197,
+    "peak_hours": [
+      "16:00",
+      "15:00",
+      "14:00"
+    ],
+    "stage_before": "13:00",
+    "target_peak_capacity": 293,
+    "buffer_bikes": 96,
+    "recommendation": "Plan for 1,907 total rentals on 2012-12-29, with the busiest hour at 16:00 (~197 rentals/hr; top hours 16:00, 15:00, 14:00). Pre-position bikes before 13:00 for a safe peak capacity of ~293 bikes/hr (includes a +96 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Total predicted demand is 1907 rentals (2054 below typical 3960). Main drivers: recent demand (566 fewer rentals), temperature (438 fewer rentals), weather conditions (308 fewer rentals), other factors (743 fewer rentals). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-29",
+    "reliability": "Low",
+    "reliability_reason": "Unusual day: rain/snow weather forecast",
+    "expected_total_rentals": 2755,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 257,
+    "peak_hours": [
+      "13:00",
+      "14:00",
+      "12:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 304,
+    "buffer_bikes": 47,
+    "recommendation": "Plan for 2,755 total rentals on 2012-12-29, with the busiest hour at 13:00 (~257 rentals/hr; top hours 13:00, 14:00, 12:00). Pre-position bikes before 11:00 for a safe peak capacity of ~304 bikes/hr (includes a +47 bike/hr buffer (50% of upper interval spread) because this is an unusual day).",
+    "explanation_summary": "Chronos-Bolt projects 2755 total rentals based on a softening 21-day demand pattern (yesterday avg 129/hr vs 21-day avg 157/hr). Caution: forecast is less reliable (Unusual day: rain/snow weather forecast).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-30",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 1624,
+    "busiest_hour": "16:00",
+    "busiest_hour_rentals": 162,
+    "peak_hours": [
+      "16:00",
+      "14:00",
+      "13:00"
+    ],
+    "stage_before": "12:00",
+    "target_peak_capacity": 162,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 1,624 total rentals on 2012-12-30, with the busiest hour at 16:00 (~162 rentals/hr; top hours 16:00, 14:00, 13:00). Pre-position bikes before 12:00 for a safe peak capacity of ~162 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 1624 rentals (1567 below typical 3192). Main drivers: recent demand (839 fewer rentals), calendar/holiday (282 fewer rentals), temperature (272 fewer rentals), other factors (174 fewer rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-30",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 1787,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 196,
+    "peak_hours": [
+      "12:00",
+      "16:00",
+      "13:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 196,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 1,787 total rentals on 2012-12-30, with the busiest hour at 12:00 (~196 rentals/hr; top hours 12:00, 16:00, 13:00). Pre-position bikes before 11:00 for a safe peak capacity of ~196 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 1787 rentals (1563 below typical 3350). Main drivers: same-hour last week (1563 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-30",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 1638,
+    "busiest_hour": "16:00",
+    "busiest_hour_rentals": 172,
+    "peak_hours": [
+      "16:00",
+      "14:00",
+      "15:00"
+    ],
+    "stage_before": "13:00",
+    "target_peak_capacity": 172,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 1,638 total rentals on 2012-12-30, with the busiest hour at 16:00 (~172 rentals/hr; top hours 16:00, 14:00, 15:00). Pre-position bikes before 13:00 for a safe peak capacity of ~172 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 1638 rentals (1553 below typical 3192). Main drivers: recent demand (839 fewer rentals), calendar/holiday (282 fewer rentals), temperature (272 fewer rentals), other factors (160 fewer rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-30",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 1593,
+    "busiest_hour": "13:00",
+    "busiest_hour_rentals": 159,
+    "peak_hours": [
+      "13:00",
+      "12:00",
+      "14:00"
+    ],
+    "stage_before": "11:00",
+    "target_peak_capacity": 159,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 1,593 total rentals on 2012-12-30, with the busiest hour at 13:00 (~159 rentals/hr; top hours 13:00, 12:00, 14:00). Pre-position bikes before 11:00 for a safe peak capacity of ~159 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 1593 total rentals based on a softening 21-day demand pattern (yesterday avg 56/hr vs 21-day avg 148/hr).",
+    "model": "ChronosBolt"
+  },
+  {
+    "day": "2012-12-31",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3193,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 404,
+    "peak_hours": [
+      "17:00",
+      "08:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 404,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,193 total rentals on 2012-12-31, with the busiest hour at 17:00 (~404 rentals/hr; top hours 17:00, 08:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~404 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Blend combines 70% LightGBM and 30% Chronos-Bolt: total predicted demand is 3193 rentals (2104 below typical 5297). Main drivers: recent demand (1122 fewer rentals), temperature (833 fewer rentals), calendar/holiday (546 fewer rentals), other factors (397 more rentals).",
+    "model": "Blend"
+  },
+  {
+    "day": "2012-12-31",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 920,
+    "busiest_hour": "12:00",
+    "busiest_hour_rentals": 135,
+    "peak_hours": [
+      "12:00",
+      "11:00",
+      "10:00"
+    ],
+    "stage_before": "09:00",
+    "target_peak_capacity": 135,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 920 total rentals on 2012-12-31, with the busiest hour at 12:00 (~135 rentals/hr; top hours 12:00, 11:00, 10:00). Pre-position bikes before 09:00 for a safe peak capacity of ~135 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Seasonal baseline copies last week's same-weekday hourly demand: total 920 rentals (4522 below typical 5442). Main drivers: same-hour last week (4522 fewer rentals).",
+    "model": "SeasonalBaseline"
+  },
+  {
+    "day": "2012-12-31",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3072,
+    "busiest_hour": "17:00",
+    "busiest_hour_rentals": 422,
+    "peak_hours": [
+      "17:00",
+      "18:00",
+      "08:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 422,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,072 total rentals on 2012-12-31, with the busiest hour at 17:00 (~422 rentals/hr; top hours 17:00, 18:00, 08:00). Pre-position bikes before 07:00 for a safe peak capacity of ~422 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Total predicted demand is 3072 rentals (2224 below typical 5297). Main drivers: recent demand (1122 fewer rentals), temperature (833 fewer rentals), calendar/holiday (546 fewer rentals), other factors (277 more rentals).",
+    "model": "LightGBM"
+  },
+  {
+    "day": "2012-12-31",
+    "reliability": "High",
+    "reliability_reason": "Normal day: calendar, weather, and recent demand within typical range.",
+    "expected_total_rentals": 3473,
+    "busiest_hour": "08:00",
+    "busiest_hour_rentals": 432,
+    "peak_hours": [
+      "08:00",
+      "17:00",
+      "18:00"
+    ],
+    "stage_before": "07:00",
+    "target_peak_capacity": 432,
+    "buffer_bikes": 0,
+    "recommendation": "Plan for 3,473 total rentals on 2012-12-31, with the busiest hour at 08:00 (~432 rentals/hr; top hours 08:00, 17:00, 18:00). Pre-position bikes before 07:00 for a safe peak capacity of ~432 bikes/hr (typical day \u2014 no extra buffer needed).",
+    "explanation_summary": "Chronos-Bolt projects 3473 total rentals based on a softening 21-day demand pattern (yesterday avg 75/hr vs 21-day avg 146/hr).",
+    "model": "ChronosBolt"
+  }
+]
